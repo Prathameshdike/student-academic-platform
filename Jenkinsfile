@@ -1,3 +1,4 @@
+// CI/CD pipeline for the Student Academic Platform
 pipeline {
     agent any
     environment {
