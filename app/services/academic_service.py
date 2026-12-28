@@ -1,3 +1,4 @@
+# Business rules: enrollment, credit limit and GPA
 from database.db import db
 
 MAX_CREDITS = 18
